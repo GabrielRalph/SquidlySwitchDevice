@@ -1,0 +1,6 @@
+**.DS_Store
+.vscode
+.history/
+**.lck
+**.kicad_prl
+/private
