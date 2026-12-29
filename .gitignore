@@ -4,3 +4,7 @@
 **.lck
 **.kicad_prl
 /private
+*-backups/
+fp-info-cache
+*.bak
+_autosave-*
