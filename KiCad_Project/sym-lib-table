@@ -9,4 +9,5 @@
   (lib (name "BuckBoostConverter")(type "KiCad")(uri "${KIPRJMOD}/BuckBoostConverter.kicad_sym")(options "")(descr ""))
   (lib (name "TPS63802")(type "KiCad")(uri "${KIPRJMOD}/ul_TPS63802DLAR/KiCADv6/TPS63802.kicad_sym")(options "")(descr ""))
   (lib (name "SMD_Switch")(type "KiCad")(uri "${KIPRJMOD}/SMD_Switch.kicad_sym")(options "")(descr ""))
+  (lib (name "Battery_NTC")(type "KiCad")(uri "${KIPRJMOD}/Battery_NTC.kicad_sym")(options "")(descr "Battery pack with NTC thermistor"))
 )

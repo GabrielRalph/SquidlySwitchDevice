@@ -55,8 +55,8 @@
 	)
 	(attr smd)
 	(fp_rect
-		(start -9 -7)
-		(end 9 7)
+		(start -7.5 -7)
+		(end 7.5 7)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -88,7 +88,7 @@
 		(uuid "30a178e6-b2ee-4f43-8e95-bcb4dc378bc7")
 	)
 	(fp_text user "+"
-		(at -10.3 5.2 0)
+		(at -9 5.65 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "34b724c9-d088-4ac7-9065-59b1331efb42")
@@ -113,32 +113,43 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -6.8 4.35)
-		(size 3.5 2.5)
+		(at -6.15 4.8)
+		(size 2.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 		(uuid "816fec27-2b7e-4f7d-a463-5f31b00d1207")
 	)
 	(pad "2" smd roundrect
-		(at 6.8 4.35)
-		(size 3.5 2.5)
+		(at 6.15 4.8)
+		(size 2.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 		(uuid "d1c681fd-880d-41b1-82b8-cb792e391915")
 	)
 	(pad "3" smd roundrect
-		(at -6.8 -4.35)
-		(size 3.5 2.5)
+		(at -6.15 -3.9)
+		(size 2.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 		(uuid "1942373f-dbca-4481-9145-c0a947f8b834")
 	)
 	(pad "3" smd roundrect
-		(at 6.8 -4.35)
-		(size 3.5 2.5)
+		(at 6.15 -3.9)
+		(size 2.2 2.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
 		(uuid "32e1d948-5997-485c-8c75-7ed9a31d7452")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../PartModels/KLJ-01304T-08R07W.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
